@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# AI crawlers welcome: GPTBot, ClaudeBot, PerplexityBot, Google-Extended
+Sitemap: https://biothrone.com/sitemap.xml
